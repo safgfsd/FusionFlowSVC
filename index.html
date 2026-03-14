@@ -1,0 +1,320 @@
+<html>
+
+<head>
+    <title>FusionFlow-SVC - Audio Samples</title>
+    <link href="XXXX" rel="stylesheet">
+    <link href="XXXX" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .container {
+            margin-top: 20px;
+            /* Add space between div blocks */
+        }
+
+        .section {
+            margin-bottom: 20px;
+            /* Adds space after section */
+        }
+    </style>
+</head>
+
+<body>
+    <div class='section'>
+        <h1>FusionFlow-SVC:A Gated Fusion-Based Framework for Robust and High-Fidelity Singing Voice Conversion</h1>
+        <h1>Abstract</h1>
+        <p> Current state-of-the-art singing voice conversion (SVC) methods, even those leveraging pre-trained models,
+            suffer from incomplete content-timbre disentanglement, leading to source timbre leakage and reduced target
+            similarity. To address this, we propose FusionFlow-SVC, a high-quality SVC system based on content-timbre
+            disentanglement and conditional flow matching. We design a gated fusion module to adaptively fuse source and
+            retrieved content features, alleviating stitching artifacts in K-nearest neighbor methods. We propose a
+            residual-based timbre extractor for thorough disentanglement and a timbre purity loss to remove content
+            information in timbre embeddings. Finally, we use efficient conditional flow matching as the generator to
+            ensure high audio quality with fewer steps. Experiments on a public dataset show that FusionFlow-SVC
+            outperforms state-of-the-art baselines across a series of objective and subjective evaluation metrics,
+            enabling the generation of high-fidelity converted singing.</p>
+    </div>
+
+    <div class="container" id="abstractdiv" style="max-width: 100%; overflow-x: auto; overflow-y: hidden;">
+        <h2>Comparative experiment</h2>
+        <table class="table table-responsive">
+            <thead>
+                <tr class="text-center">
+                    <td>source audio</td>
+                    <td>reference audio</td>
+                    <td>So-Vits-SVC</td>
+                    <td>DiffSVC</td>
+                    <td>NeuCoSVC</td>
+                    <td>FusionFlow-SVC</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="pure-table-odd">
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # 源音频
+                            <source src="./data/Comparative/1-1.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # 目标音频
+                            <source src="./data/Comparative/1-2.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # So-Vits-SVC
+                            <source src="./data/Comparative/1-4.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # DiffSVC
+                            <source src="./data/Comparative/1-5.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # NeuCoSVC
+                            <source src="./data/Comparative/1-6.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;"> # FusionFlow-SVC
+                            <source src="./data/Comparative/1-3.wav" type="audio/mpeg">
+                        </audio>
+
+                </tr>
+                <tr class="pure-table-odd">
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-1.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-2.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-4.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-5.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-6.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/2-3.wav" type="audio/mpeg">
+                        </audio>
+
+
+                </tr>
+                <tr class="pure-table-odd">
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-1.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-2.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-4.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-5.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-6.wav" type="audio/mpeg">
+                        </audio>
+                    </td>
+                    <td class="text-center">
+                        <audio controls="" style="width: 285px;">
+                            <source src="./data/Comparative/3-3.wav" type="audio/mpeg">
+                        </audio>
+
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="container" id="abstractdiv" style="max-width: 100%; overflow-x: auto; overflow-y: hidden;">
+        <h2>Ablation study
+            </h3>
+            <table class="table table-responsive">
+                <thead>
+                    <tr class="text-center">
+                        <td>source audio</td>
+                        <td>reference audio</td>
+                        <td>FusionFlow-SVC</td>
+                        <td>w/o GateFusion</td>
+                        <td>w/o PurityLoss</td>
+                        <td>w/o residual</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="pure-table-odd">
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-1.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-2.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-3.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-4.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-5.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/1-6.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+
+
+                    </tr>
+                    <tr class="pure-table-odd">
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-1.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-2.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-3.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-4.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-5.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/2-6.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+
+                    </tr>
+                    <tr class="pure-table-odd">
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-1.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-2.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-3.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-4.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-5.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+                        <td class="text-center">
+                            <audio controls="" style="width: 285px;">
+                                <source src="./data/ablation/3-6.wav" type="audio/mpeg">
+                            </audio>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+            </table>
+    </div>
+    <hr>
+
+    <script>
+        (function () {
+            function c() {
+                var b = a.contentDocument || a.contentWindow.document;
+                if (b) {
+                    var d = b.createElement('script');
+                    d.innerHTML = "window.__CF$cv$params={r:'98099d352d891500',t:'MTc1ODEyMjcwNA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+                    b.getElementsByTagName('head')[0].appendChild(d)
+                }
+            }
+            if (document.body) {
+                var a = document.createElement('iframe');
+                a.height = 1;
+                a.width = 1;
+                a.style.position = 'absolute';
+                a.style.top = 0;
+                a.style.left = 0;
+                a.style.border = 'none';
+                a.style.visibility = 'hidden';
+                document.body.appendChild(a);
+                if ('loading' !== document.readyState)
+                    c();
+                else if (window.addEventListener)
+                    document.addEventListener('DOMContentLoaded', c);
+                else {
+                    var e = document.onreadystatechange || function () { }
+                        ;
+                    document.onreadystatechange = function (b) {
+                        e(b);
+                        'loading' !== document.readyState && (document.onreadystatechange = e,
+                            c())
+                    }
+                }
+            }
+        }
+        )();
+    </script>
+    <script defer
+        src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+        integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+        data-cf-beacon='{"version":"2024.11.0","token":"a91e086813be4c85866426ceaf974bfc","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
